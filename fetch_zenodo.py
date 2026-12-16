@@ -4,8 +4,8 @@ import requests
 
 # --- CONFIGURATION ---
 # Provide your ORCID (recommended) OR set ORCID = None and use AUTHOR_NAME
-ORCID = "0000-0001-6177-9749"  # e.g., "0000-0002-1825-0097"
-AUTHOR_NAME = "Nicoli, Alessandro"    # e.g., "Nicoli, Mario" (or "First Last")
+ORCID = "XXX"  # e.g., "0000-0002-1825-0097"
+AUTHOR_NAME = "Last, First"    # e.g., "Nicoli, Mario" (or "First Last")
 
 # Optional: Personal access token (needed only for restricted/private records)
 ACCESS_TOKEN = None
